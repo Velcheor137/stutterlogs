@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "stutterlogs",
+	"version": "${version}",
+	"name": "Stutter Logs",
+	"description": "Записывает всё, что происходит в игре, в файл JFR для поиска причин фризов.",
+	"authors": [
+		"Velcheor137"
+	],
+	"contact": {
+		"sources": "https://github.com/Velcheor137/stutterlogs"
+	},
+	"environment": "client",
+	"entrypoints": {
+		"preLaunch": [
+			"io.github.velcheor137.stutterlogs.StutterLogs"
+		]
+	},
+	"mixins": [
+		"stutterlogs.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "1.21.11",
+		"java": ">=21"
+	}
+}

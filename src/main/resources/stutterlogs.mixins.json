@@ -1,0 +1,20 @@
+{
+	"required": true,
+	"package": "io.github.velcheor137.stutterlogs.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"plugin": "io.github.velcheor137.stutterlogs.MixinTracker",
+	"client": [
+		"BlockableEventLoopMixin",
+		"ClientLevelMixin",
+		"GlCommandEncoderMixin",
+		"GlDeviceMixin",
+		"MinecraftMixin",
+		"MinecraftServerMixin",
+		"PacketHandleMixin",
+		"RenderSystemMixin",
+		"SectionCompilerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
